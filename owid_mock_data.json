@@ -1,0 +1,2994 @@
+{
+  "IND": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 844,
+      "new_deaths": 17,
+      "total_cases": 10844,
+      "total_deaths": 117,
+      "new_vaccinations": 14343374,
+      "total_vaccinations": 14343374
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 525,
+      "new_deaths": 6,
+      "total_cases": 11369,
+      "total_deaths": 123,
+      "new_vaccinations": 6272258,
+      "total_vaccinations": 20615632
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 255,
+      "new_deaths": 13,
+      "total_cases": 11624,
+      "total_deaths": 136,
+      "new_vaccinations": 8220237,
+      "total_vaccinations": 28835869
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 343,
+      "new_deaths": 7,
+      "total_cases": 11967,
+      "total_deaths": 143,
+      "new_vaccinations": 4518382,
+      "total_vaccinations": 33354251
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 999,
+      "new_deaths": 15,
+      "total_cases": 12966,
+      "total_deaths": 158,
+      "new_vaccinations": 14219327,
+      "total_vaccinations": 47573578
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 111,
+      "new_deaths": 3,
+      "total_cases": 13077,
+      "total_deaths": 161,
+      "new_vaccinations": 4959546,
+      "total_vaccinations": 52533124
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 697,
+      "new_deaths": 2,
+      "total_cases": 13774,
+      "total_deaths": 163,
+      "new_vaccinations": 9799532,
+      "total_vaccinations": 62332656
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 701,
+      "new_deaths": 9,
+      "total_cases": 14475,
+      "total_deaths": 172,
+      "new_vaccinations": 8981831,
+      "total_vaccinations": 71314487
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 604,
+      "new_deaths": 20,
+      "total_cases": 15079,
+      "total_deaths": 192,
+      "new_vaccinations": 3376127,
+      "total_vaccinations": 74690614
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 204,
+      "new_deaths": 16,
+      "total_cases": 15283,
+      "total_deaths": 208,
+      "new_vaccinations": 10151578,
+      "total_vaccinations": 84842192
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 920,
+      "new_deaths": 19,
+      "total_cases": 16203,
+      "total_deaths": 227,
+      "new_vaccinations": 9338769,
+      "total_vaccinations": 94180961
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 491,
+      "new_deaths": 14,
+      "total_cases": 16694,
+      "total_deaths": 241,
+      "new_vaccinations": 6350328,
+      "total_vaccinations": 100531289
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 736,
+      "new_deaths": 20,
+      "total_cases": 17430,
+      "total_deaths": 261,
+      "new_vaccinations": 4367838,
+      "total_vaccinations": 104899127
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 969,
+      "new_deaths": 1,
+      "total_cases": 18399,
+      "total_deaths": 262,
+      "new_vaccinations": 7508175,
+      "total_vaccinations": 112407302
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 567,
+      "new_deaths": 3,
+      "total_cases": 18966,
+      "total_deaths": 265,
+      "new_vaccinations": 8654691,
+      "total_vaccinations": 121061993
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 717,
+      "new_deaths": 10,
+      "total_cases": 19683,
+      "total_deaths": 275,
+      "new_vaccinations": 9725173,
+      "total_vaccinations": 130787166
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 762,
+      "new_deaths": 11,
+      "total_cases": 20445,
+      "total_deaths": 286,
+      "new_vaccinations": 9859278,
+      "total_vaccinations": 140646444
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 659,
+      "new_deaths": 16,
+      "total_cases": 21104,
+      "total_deaths": 302,
+      "new_vaccinations": 8115900,
+      "total_vaccinations": 148762344
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 533,
+      "new_deaths": 16,
+      "total_cases": 21637,
+      "total_deaths": 318,
+      "new_vaccinations": 5373104,
+      "total_vaccinations": 154135448
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 362,
+      "new_deaths": 7,
+      "total_cases": 21999,
+      "total_deaths": 325,
+      "new_vaccinations": 4738035,
+      "total_vaccinations": 158873483
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 641,
+      "new_deaths": 9,
+      "total_cases": 22640,
+      "total_deaths": 334,
+      "new_vaccinations": 6218452,
+      "total_vaccinations": 165091935
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 828,
+      "new_deaths": 10,
+      "total_cases": 23468,
+      "total_deaths": 344,
+      "new_vaccinations": 7007899,
+      "total_vaccinations": 172099834
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 808,
+      "new_deaths": 17,
+      "total_cases": 24276,
+      "total_deaths": 361,
+      "new_vaccinations": 10270762,
+      "total_vaccinations": 182370596
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 876,
+      "new_deaths": 10,
+      "total_cases": 25152,
+      "total_deaths": 371,
+      "new_vaccinations": 11009540,
+      "total_vaccinations": 193380136
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 455,
+      "new_deaths": 6,
+      "total_cases": 25607,
+      "total_deaths": 377,
+      "new_vaccinations": 5561346,
+      "total_vaccinations": 198941482
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 481,
+      "new_deaths": 7,
+      "total_cases": 26088,
+      "total_deaths": 384,
+      "new_vaccinations": 10293239,
+      "total_vaccinations": 209234721
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 843,
+      "new_deaths": 1,
+      "total_cases": 26931,
+      "total_deaths": 385,
+      "new_vaccinations": 12362628,
+      "total_vaccinations": 221597349
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 180,
+      "new_deaths": 6,
+      "total_cases": 27111,
+      "total_deaths": 391,
+      "new_vaccinations": 13251897,
+      "total_vaccinations": 234849246
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 361,
+      "new_deaths": 19,
+      "total_cases": 27472,
+      "total_deaths": 410,
+      "new_vaccinations": 9559038,
+      "total_vaccinations": 244408284
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 143,
+      "new_deaths": 18,
+      "total_cases": 27615,
+      "total_deaths": 428,
+      "new_vaccinations": 3494711,
+      "total_vaccinations": 247902995
+    }
+  ],
+  "USA": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 644,
+      "new_deaths": 3,
+      "total_cases": 10644,
+      "total_deaths": 103,
+      "new_vaccinations": 3105969,
+      "total_vaccinations": 3105969
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 592,
+      "new_deaths": 12,
+      "total_cases": 11236,
+      "total_deaths": 115,
+      "new_vaccinations": 4710962,
+      "total_vaccinations": 7816931
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 680,
+      "new_deaths": 19,
+      "total_cases": 11916,
+      "total_deaths": 134,
+      "new_vaccinations": 1097711,
+      "total_vaccinations": 8914642
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 601,
+      "new_deaths": 11,
+      "total_cases": 12517,
+      "total_deaths": 145,
+      "new_vaccinations": 1151748,
+      "total_vaccinations": 10066390
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 389,
+      "new_deaths": 0,
+      "total_cases": 12906,
+      "total_deaths": 145,
+      "new_vaccinations": 2232707,
+      "total_vaccinations": 12299097
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 139,
+      "new_deaths": 10,
+      "total_cases": 13045,
+      "total_deaths": 155,
+      "new_vaccinations": 1228522,
+      "total_vaccinations": 13527619
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 572,
+      "new_deaths": 13,
+      "total_cases": 13617,
+      "total_deaths": 168,
+      "new_vaccinations": 4462856,
+      "total_vaccinations": 17990475
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 541,
+      "new_deaths": 18,
+      "total_cases": 14158,
+      "total_deaths": 186,
+      "new_vaccinations": 4176364,
+      "total_vaccinations": 22166839
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 661,
+      "new_deaths": 5,
+      "total_cases": 14819,
+      "total_deaths": 191,
+      "new_vaccinations": 1647718,
+      "total_vaccinations": 23814557
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 816,
+      "new_deaths": 11,
+      "total_cases": 15635,
+      "total_deaths": 202,
+      "new_vaccinations": 4281941,
+      "total_vaccinations": 28096498
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 829,
+      "new_deaths": 17,
+      "total_cases": 16464,
+      "total_deaths": 219,
+      "new_vaccinations": 2872353,
+      "total_vaccinations": 30968851
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 204,
+      "new_deaths": 8,
+      "total_cases": 16668,
+      "total_deaths": 227,
+      "new_vaccinations": 1681303,
+      "total_vaccinations": 32650154
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 639,
+      "new_deaths": 11,
+      "total_cases": 17307,
+      "total_deaths": 238,
+      "new_vaccinations": 1273072,
+      "total_vaccinations": 33923226
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 394,
+      "new_deaths": 1,
+      "total_cases": 17701,
+      "total_deaths": 239,
+      "new_vaccinations": 4746571,
+      "total_vaccinations": 38669797
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 283,
+      "new_deaths": 13,
+      "total_cases": 17984,
+      "total_deaths": 252,
+      "new_vaccinations": 2582222,
+      "total_vaccinations": 41252019
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 116,
+      "new_deaths": 18,
+      "total_cases": 18100,
+      "total_deaths": 270,
+      "new_vaccinations": 4319857,
+      "total_vaccinations": 45571876
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 866,
+      "new_deaths": 11,
+      "total_cases": 18966,
+      "total_deaths": 281,
+      "new_vaccinations": 1387514,
+      "total_vaccinations": 46959390
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 360,
+      "new_deaths": 2,
+      "total_cases": 19326,
+      "total_deaths": 283,
+      "new_vaccinations": 4846850,
+      "total_vaccinations": 51806240
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 623,
+      "new_deaths": 14,
+      "total_cases": 19949,
+      "total_deaths": 297,
+      "new_vaccinations": 2592471,
+      "total_vaccinations": 54398711
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 122,
+      "new_deaths": 15,
+      "total_cases": 20071,
+      "total_deaths": 312,
+      "new_vaccinations": 2934778,
+      "total_vaccinations": 57333489
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 286,
+      "new_deaths": 17,
+      "total_cases": 20357,
+      "total_deaths": 329,
+      "new_vaccinations": 3315257,
+      "total_vaccinations": 60648746
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 471,
+      "new_deaths": 6,
+      "total_cases": 20828,
+      "total_deaths": 335,
+      "new_vaccinations": 1269204,
+      "total_vaccinations": 61917950
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 448,
+      "new_deaths": 6,
+      "total_cases": 21276,
+      "total_deaths": 341,
+      "new_vaccinations": 4153304,
+      "total_vaccinations": 66071254
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 731,
+      "new_deaths": 2,
+      "total_cases": 22007,
+      "total_deaths": 343,
+      "new_vaccinations": 3408983,
+      "total_vaccinations": 69480237
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 321,
+      "new_deaths": 12,
+      "total_cases": 22328,
+      "total_deaths": 355,
+      "new_vaccinations": 3217727,
+      "total_vaccinations": 72697964
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 790,
+      "new_deaths": 2,
+      "total_cases": 23118,
+      "total_deaths": 357,
+      "new_vaccinations": 2010442,
+      "total_vaccinations": 74708406
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 454,
+      "new_deaths": 5,
+      "total_cases": 23572,
+      "total_deaths": 362,
+      "new_vaccinations": 4458463,
+      "total_vaccinations": 79166869
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 456,
+      "new_deaths": 18,
+      "total_cases": 24028,
+      "total_deaths": 380,
+      "new_vaccinations": 2216118,
+      "total_vaccinations": 81382987
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 148,
+      "new_deaths": 13,
+      "total_cases": 24176,
+      "total_deaths": 393,
+      "new_vaccinations": 1325885,
+      "total_vaccinations": 82708872
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 234,
+      "new_deaths": 8,
+      "total_cases": 24410,
+      "total_deaths": 401,
+      "new_vaccinations": 4217287,
+      "total_vaccinations": 86926159
+    }
+  ],
+  "BRA": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 518,
+      "new_deaths": 20,
+      "total_cases": 10518,
+      "total_deaths": 120,
+      "new_vaccinations": 466342,
+      "total_vaccinations": 466342
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 867,
+      "new_deaths": 7,
+      "total_cases": 11385,
+      "total_deaths": 127,
+      "new_vaccinations": 303124,
+      "total_vaccinations": 769466
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 131,
+      "new_deaths": 3,
+      "total_cases": 11516,
+      "total_deaths": 130,
+      "new_vaccinations": 488628,
+      "total_vaccinations": 1258094
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 517,
+      "new_deaths": 4,
+      "total_cases": 12033,
+      "total_deaths": 134,
+      "new_vaccinations": 151031,
+      "total_vaccinations": 1409125
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 808,
+      "new_deaths": 6,
+      "total_cases": 12841,
+      "total_deaths": 140,
+      "new_vaccinations": 123210,
+      "total_vaccinations": 1532335
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 147,
+      "new_deaths": 10,
+      "total_cases": 12988,
+      "total_deaths": 150,
+      "new_vaccinations": 450485,
+      "total_vaccinations": 1982820
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 205,
+      "new_deaths": 0,
+      "total_cases": 13193,
+      "total_deaths": 150,
+      "new_vaccinations": 461529,
+      "total_vaccinations": 2444349
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 262,
+      "new_deaths": 20,
+      "total_cases": 13455,
+      "total_deaths": 170,
+      "new_vaccinations": 255702,
+      "total_vaccinations": 2700051
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 156,
+      "new_deaths": 3,
+      "total_cases": 13611,
+      "total_deaths": 173,
+      "new_vaccinations": 385532,
+      "total_vaccinations": 3085583
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 640,
+      "new_deaths": 18,
+      "total_cases": 14251,
+      "total_deaths": 191,
+      "new_vaccinations": 104208,
+      "total_vaccinations": 3189791
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 990,
+      "new_deaths": 17,
+      "total_cases": 15241,
+      "total_deaths": 208,
+      "new_vaccinations": 108472,
+      "total_vaccinations": 3298263
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 589,
+      "new_deaths": 17,
+      "total_cases": 15830,
+      "total_deaths": 225,
+      "new_vaccinations": 455558,
+      "total_vaccinations": 3753821
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 147,
+      "new_deaths": 4,
+      "total_cases": 15977,
+      "total_deaths": 229,
+      "new_vaccinations": 460817,
+      "total_vaccinations": 4214638
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 877,
+      "new_deaths": 7,
+      "total_cases": 16854,
+      "total_deaths": 236,
+      "new_vaccinations": 333718,
+      "total_vaccinations": 4548356
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 654,
+      "new_deaths": 16,
+      "total_cases": 17508,
+      "total_deaths": 252,
+      "new_vaccinations": 382565,
+      "total_vaccinations": 4930921
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 379,
+      "new_deaths": 6,
+      "total_cases": 17887,
+      "total_deaths": 258,
+      "new_vaccinations": 461725,
+      "total_vaccinations": 5392646
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 201,
+      "new_deaths": 16,
+      "total_cases": 18088,
+      "total_deaths": 274,
+      "new_vaccinations": 136480,
+      "total_vaccinations": 5529126
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 783,
+      "new_deaths": 16,
+      "total_cases": 18871,
+      "total_deaths": 290,
+      "new_vaccinations": 352724,
+      "total_vaccinations": 5881850
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 795,
+      "new_deaths": 8,
+      "total_cases": 19666,
+      "total_deaths": 298,
+      "new_vaccinations": 371647,
+      "total_vaccinations": 6253497
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 710,
+      "new_deaths": 16,
+      "total_cases": 20376,
+      "total_deaths": 314,
+      "new_vaccinations": 333182,
+      "total_vaccinations": 6586679
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 676,
+      "new_deaths": 6,
+      "total_cases": 21052,
+      "total_deaths": 320,
+      "new_vaccinations": 177211,
+      "total_vaccinations": 6763890
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 768,
+      "new_deaths": 8,
+      "total_cases": 21820,
+      "total_deaths": 328,
+      "new_vaccinations": 318449,
+      "total_vaccinations": 7082339
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 757,
+      "new_deaths": 14,
+      "total_cases": 22577,
+      "total_deaths": 342,
+      "new_vaccinations": 256901,
+      "total_vaccinations": 7339240
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 462,
+      "new_deaths": 9,
+      "total_cases": 23039,
+      "total_deaths": 351,
+      "new_vaccinations": 220305,
+      "total_vaccinations": 7559545
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 962,
+      "new_deaths": 18,
+      "total_cases": 24001,
+      "total_deaths": 369,
+      "new_vaccinations": 497673,
+      "total_vaccinations": 8057218
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 297,
+      "new_deaths": 8,
+      "total_cases": 24298,
+      "total_deaths": 377,
+      "new_vaccinations": 112873,
+      "total_vaccinations": 8170091
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 401,
+      "new_deaths": 3,
+      "total_cases": 24699,
+      "total_deaths": 380,
+      "new_vaccinations": 254872,
+      "total_vaccinations": 8424963
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 699,
+      "new_deaths": 20,
+      "total_cases": 25398,
+      "total_deaths": 400,
+      "new_vaccinations": 394000,
+      "total_vaccinations": 8818963
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 591,
+      "new_deaths": 12,
+      "total_cases": 25989,
+      "total_deaths": 412,
+      "new_vaccinations": 250278,
+      "total_vaccinations": 9069241
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 743,
+      "new_deaths": 9,
+      "total_cases": 26732,
+      "total_deaths": 421,
+      "new_vaccinations": 444327,
+      "total_vaccinations": 9513568
+    }
+  ],
+  "RUS": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 210,
+      "new_deaths": 20,
+      "total_cases": 10210,
+      "total_deaths": 120,
+      "new_vaccinations": 139202,
+      "total_vaccinations": 139202
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 678,
+      "new_deaths": 1,
+      "total_cases": 10888,
+      "total_deaths": 121,
+      "new_vaccinations": 236750,
+      "total_vaccinations": 375952
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 901,
+      "new_deaths": 10,
+      "total_cases": 11789,
+      "total_deaths": 131,
+      "new_vaccinations": 329895,
+      "total_vaccinations": 705847
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 505,
+      "new_deaths": 20,
+      "total_cases": 12294,
+      "total_deaths": 151,
+      "new_vaccinations": 480329,
+      "total_vaccinations": 1186176
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 928,
+      "new_deaths": 18,
+      "total_cases": 13222,
+      "total_deaths": 169,
+      "new_vaccinations": 256701,
+      "total_vaccinations": 1442877
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 783,
+      "new_deaths": 16,
+      "total_cases": 14005,
+      "total_deaths": 185,
+      "new_vaccinations": 453115,
+      "total_vaccinations": 1895992
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 138,
+      "new_deaths": 1,
+      "total_cases": 14143,
+      "total_deaths": 186,
+      "new_vaccinations": 472130,
+      "total_vaccinations": 2368122
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 430,
+      "new_deaths": 0,
+      "total_cases": 14573,
+      "total_deaths": 186,
+      "new_vaccinations": 436985,
+      "total_vaccinations": 2805107
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 652,
+      "new_deaths": 4,
+      "total_cases": 15225,
+      "total_deaths": 190,
+      "new_vaccinations": 366705,
+      "total_vaccinations": 3171812
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 905,
+      "new_deaths": 1,
+      "total_cases": 16130,
+      "total_deaths": 191,
+      "new_vaccinations": 489613,
+      "total_vaccinations": 3661425
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 881,
+      "new_deaths": 18,
+      "total_cases": 17011,
+      "total_deaths": 209,
+      "new_vaccinations": 341777,
+      "total_vaccinations": 4003202
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 368,
+      "new_deaths": 14,
+      "total_cases": 17379,
+      "total_deaths": 223,
+      "new_vaccinations": 211680,
+      "total_vaccinations": 4214882
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 793,
+      "new_deaths": 16,
+      "total_cases": 18172,
+      "total_deaths": 239,
+      "new_vaccinations": 101702,
+      "total_vaccinations": 4316584
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 702,
+      "new_deaths": 9,
+      "total_cases": 18874,
+      "total_deaths": 248,
+      "new_vaccinations": 424433,
+      "total_vaccinations": 4741017
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 877,
+      "new_deaths": 11,
+      "total_cases": 19751,
+      "total_deaths": 259,
+      "new_vaccinations": 118553,
+      "total_vaccinations": 4859570
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 827,
+      "new_deaths": 4,
+      "total_cases": 20578,
+      "total_deaths": 263,
+      "new_vaccinations": 436355,
+      "total_vaccinations": 5295925
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 949,
+      "new_deaths": 11,
+      "total_cases": 21527,
+      "total_deaths": 274,
+      "new_vaccinations": 303843,
+      "total_vaccinations": 5599768
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 876,
+      "new_deaths": 9,
+      "total_cases": 22403,
+      "total_deaths": 283,
+      "new_vaccinations": 401351,
+      "total_vaccinations": 6001119
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 204,
+      "new_deaths": 10,
+      "total_cases": 22607,
+      "total_deaths": 293,
+      "new_vaccinations": 411403,
+      "total_vaccinations": 6412522
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 981,
+      "new_deaths": 10,
+      "total_cases": 23588,
+      "total_deaths": 303,
+      "new_vaccinations": 415113,
+      "total_vaccinations": 6827635
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 730,
+      "new_deaths": 13,
+      "total_cases": 24318,
+      "total_deaths": 316,
+      "new_vaccinations": 203400,
+      "total_vaccinations": 7031035
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 505,
+      "new_deaths": 2,
+      "total_cases": 24823,
+      "total_deaths": 318,
+      "new_vaccinations": 191816,
+      "total_vaccinations": 7222851
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 537,
+      "new_deaths": 2,
+      "total_cases": 25360,
+      "total_deaths": 320,
+      "new_vaccinations": 152123,
+      "total_vaccinations": 7374974
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 752,
+      "new_deaths": 13,
+      "total_cases": 26112,
+      "total_deaths": 333,
+      "new_vaccinations": 498049,
+      "total_vaccinations": 7873023
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 439,
+      "new_deaths": 0,
+      "total_cases": 26551,
+      "total_deaths": 333,
+      "new_vaccinations": 412130,
+      "total_vaccinations": 8285153
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 829,
+      "new_deaths": 20,
+      "total_cases": 27380,
+      "total_deaths": 353,
+      "new_vaccinations": 182703,
+      "total_vaccinations": 8467856
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 666,
+      "new_deaths": 15,
+      "total_cases": 28046,
+      "total_deaths": 368,
+      "new_vaccinations": 138856,
+      "total_vaccinations": 8606712
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 504,
+      "new_deaths": 12,
+      "total_cases": 28550,
+      "total_deaths": 380,
+      "new_vaccinations": 315742,
+      "total_vaccinations": 8922454
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 144,
+      "new_deaths": 17,
+      "total_cases": 28694,
+      "total_deaths": 397,
+      "new_vaccinations": 151995,
+      "total_vaccinations": 9074449
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 767,
+      "new_deaths": 7,
+      "total_cases": 29461,
+      "total_deaths": 404,
+      "new_vaccinations": 353088,
+      "total_vaccinations": 9427537
+    }
+  ],
+  "CHN": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 326,
+      "new_deaths": 16,
+      "total_cases": 10326,
+      "total_deaths": 116,
+      "new_vaccinations": 9413251,
+      "total_vaccinations": 9413251
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 945,
+      "new_deaths": 6,
+      "total_cases": 11271,
+      "total_deaths": 122,
+      "new_vaccinations": 17983685,
+      "total_vaccinations": 27396936
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 746,
+      "new_deaths": 11,
+      "total_cases": 12017,
+      "total_deaths": 133,
+      "new_vaccinations": 8439201,
+      "total_vaccinations": 35836137
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 298,
+      "new_deaths": 3,
+      "total_cases": 12315,
+      "total_deaths": 136,
+      "new_vaccinations": 18781808,
+      "total_vaccinations": 54617945
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 518,
+      "new_deaths": 14,
+      "total_cases": 12833,
+      "total_deaths": 150,
+      "new_vaccinations": 13652726,
+      "total_vaccinations": 68270671
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 325,
+      "new_deaths": 6,
+      "total_cases": 13158,
+      "total_deaths": 156,
+      "new_vaccinations": 17143157,
+      "total_vaccinations": 85413828
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 504,
+      "new_deaths": 5,
+      "total_cases": 13662,
+      "total_deaths": 161,
+      "new_vaccinations": 11564152,
+      "total_vaccinations": 96977980
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 691,
+      "new_deaths": 8,
+      "total_cases": 14353,
+      "total_deaths": 169,
+      "new_vaccinations": 5517615,
+      "total_vaccinations": 102495595
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 251,
+      "new_deaths": 2,
+      "total_cases": 14604,
+      "total_deaths": 171,
+      "new_vaccinations": 9774171,
+      "total_vaccinations": 112269766
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 822,
+      "new_deaths": 10,
+      "total_cases": 15426,
+      "total_deaths": 181,
+      "new_vaccinations": 8542621,
+      "total_vaccinations": 120812387
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 150,
+      "new_deaths": 18,
+      "total_cases": 15576,
+      "total_deaths": 199,
+      "new_vaccinations": 6169817,
+      "total_vaccinations": 126982204
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 632,
+      "new_deaths": 12,
+      "total_cases": 16208,
+      "total_deaths": 211,
+      "new_vaccinations": 8241059,
+      "total_vaccinations": 135223263
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 247,
+      "new_deaths": 16,
+      "total_cases": 16455,
+      "total_deaths": 227,
+      "new_vaccinations": 12524910,
+      "total_vaccinations": 147748173
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 147,
+      "new_deaths": 15,
+      "total_cases": 16602,
+      "total_deaths": 242,
+      "new_vaccinations": 6209707,
+      "total_vaccinations": 153957880
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 491,
+      "new_deaths": 11,
+      "total_cases": 17093,
+      "total_deaths": 253,
+      "new_vaccinations": 7408468,
+      "total_vaccinations": 161366348
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 855,
+      "new_deaths": 13,
+      "total_cases": 17948,
+      "total_deaths": 266,
+      "new_vaccinations": 19009474,
+      "total_vaccinations": 180375822
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 685,
+      "new_deaths": 14,
+      "total_cases": 18633,
+      "total_deaths": 280,
+      "new_vaccinations": 19071247,
+      "total_vaccinations": 199447069
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 213,
+      "new_deaths": 20,
+      "total_cases": 18846,
+      "total_deaths": 300,
+      "new_vaccinations": 8831303,
+      "total_vaccinations": 208278372
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 737,
+      "new_deaths": 18,
+      "total_cases": 19583,
+      "total_deaths": 318,
+      "new_vaccinations": 8548500,
+      "total_vaccinations": 216826872
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 252,
+      "new_deaths": 0,
+      "total_cases": 19835,
+      "total_deaths": 318,
+      "new_vaccinations": 15876224,
+      "total_vaccinations": 232703096
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 710,
+      "new_deaths": 8,
+      "total_cases": 20545,
+      "total_deaths": 326,
+      "new_vaccinations": 16668125,
+      "total_vaccinations": 249371221
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 317,
+      "new_deaths": 4,
+      "total_cases": 20862,
+      "total_deaths": 330,
+      "new_vaccinations": 11218920,
+      "total_vaccinations": 260590141
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 166,
+      "new_deaths": 16,
+      "total_cases": 21028,
+      "total_deaths": 346,
+      "new_vaccinations": 10146090,
+      "total_vaccinations": 270736231
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 720,
+      "new_deaths": 20,
+      "total_cases": 21748,
+      "total_deaths": 366,
+      "new_vaccinations": 13939589,
+      "total_vaccinations": 284675820
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 404,
+      "new_deaths": 20,
+      "total_cases": 22152,
+      "total_deaths": 386,
+      "new_vaccinations": 17700619,
+      "total_vaccinations": 302376439
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 743,
+      "new_deaths": 18,
+      "total_cases": 22895,
+      "total_deaths": 404,
+      "new_vaccinations": 11674618,
+      "total_vaccinations": 314051057
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 333,
+      "new_deaths": 4,
+      "total_cases": 23228,
+      "total_deaths": 408,
+      "new_vaccinations": 10384289,
+      "total_vaccinations": 324435346
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 533,
+      "new_deaths": 9,
+      "total_cases": 23761,
+      "total_deaths": 417,
+      "new_vaccinations": 18294400,
+      "total_vaccinations": 342729746
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 970,
+      "new_deaths": 8,
+      "total_cases": 24731,
+      "total_deaths": 425,
+      "new_vaccinations": 14697698,
+      "total_vaccinations": 357427444
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 523,
+      "new_deaths": 0,
+      "total_cases": 25254,
+      "total_deaths": 425,
+      "new_vaccinations": 15749941,
+      "total_vaccinations": 373177385
+    }
+  ],
+  "GBR": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 775,
+      "new_deaths": 5,
+      "total_cases": 10775,
+      "total_deaths": 105,
+      "new_vaccinations": 346579,
+      "total_vaccinations": 346579
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 118,
+      "new_deaths": 13,
+      "total_cases": 10893,
+      "total_deaths": 118,
+      "new_vaccinations": 169885,
+      "total_vaccinations": 516464
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 396,
+      "new_deaths": 19,
+      "total_cases": 11289,
+      "total_deaths": 137,
+      "new_vaccinations": 480121,
+      "total_vaccinations": 996585
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 989,
+      "new_deaths": 15,
+      "total_cases": 12278,
+      "total_deaths": 152,
+      "new_vaccinations": 341311,
+      "total_vaccinations": 1337896
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 629,
+      "new_deaths": 5,
+      "total_cases": 12907,
+      "total_deaths": 157,
+      "new_vaccinations": 150001,
+      "total_vaccinations": 1487897
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 116,
+      "new_deaths": 7,
+      "total_cases": 13023,
+      "total_deaths": 164,
+      "new_vaccinations": 364867,
+      "total_vaccinations": 1852764
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 639,
+      "new_deaths": 4,
+      "total_cases": 13662,
+      "total_deaths": 168,
+      "new_vaccinations": 384377,
+      "total_vaccinations": 2237141
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 757,
+      "new_deaths": 9,
+      "total_cases": 14419,
+      "total_deaths": 177,
+      "new_vaccinations": 378007,
+      "total_vaccinations": 2615148
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 239,
+      "new_deaths": 4,
+      "total_cases": 14658,
+      "total_deaths": 181,
+      "new_vaccinations": 442989,
+      "total_vaccinations": 3058137
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 259,
+      "new_deaths": 7,
+      "total_cases": 14917,
+      "total_deaths": 188,
+      "new_vaccinations": 486009,
+      "total_vaccinations": 3544146
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 224,
+      "new_deaths": 9,
+      "total_cases": 15141,
+      "total_deaths": 197,
+      "new_vaccinations": 153298,
+      "total_vaccinations": 3697444
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 838,
+      "new_deaths": 8,
+      "total_cases": 15979,
+      "total_deaths": 205,
+      "new_vaccinations": 473770,
+      "total_vaccinations": 4171214
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 853,
+      "new_deaths": 3,
+      "total_cases": 16832,
+      "total_deaths": 208,
+      "new_vaccinations": 106783,
+      "total_vaccinations": 4277997
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 641,
+      "new_deaths": 10,
+      "total_cases": 17473,
+      "total_deaths": 218,
+      "new_vaccinations": 343072,
+      "total_vaccinations": 4621069
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 156,
+      "new_deaths": 8,
+      "total_cases": 17629,
+      "total_deaths": 226,
+      "new_vaccinations": 130804,
+      "total_vaccinations": 4751873
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 512,
+      "new_deaths": 16,
+      "total_cases": 18141,
+      "total_deaths": 242,
+      "new_vaccinations": 363768,
+      "total_vaccinations": 5115641
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 426,
+      "new_deaths": 18,
+      "total_cases": 18567,
+      "total_deaths": 260,
+      "new_vaccinations": 465160,
+      "total_vaccinations": 5580801
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 765,
+      "new_deaths": 13,
+      "total_cases": 19332,
+      "total_deaths": 273,
+      "new_vaccinations": 402448,
+      "total_vaccinations": 5983249
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 703,
+      "new_deaths": 5,
+      "total_cases": 20035,
+      "total_deaths": 278,
+      "new_vaccinations": 459594,
+      "total_vaccinations": 6442843
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 916,
+      "new_deaths": 11,
+      "total_cases": 20951,
+      "total_deaths": 289,
+      "new_vaccinations": 333249,
+      "total_vaccinations": 6776092
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 863,
+      "new_deaths": 6,
+      "total_cases": 21814,
+      "total_deaths": 295,
+      "new_vaccinations": 174978,
+      "total_vaccinations": 6951070
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 907,
+      "new_deaths": 15,
+      "total_cases": 22721,
+      "total_deaths": 310,
+      "new_vaccinations": 386004,
+      "total_vaccinations": 7337074
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 714,
+      "new_deaths": 12,
+      "total_cases": 23435,
+      "total_deaths": 322,
+      "new_vaccinations": 281078,
+      "total_vaccinations": 7618152
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 876,
+      "new_deaths": 2,
+      "total_cases": 24311,
+      "total_deaths": 324,
+      "new_vaccinations": 216722,
+      "total_vaccinations": 7834874
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 604,
+      "new_deaths": 19,
+      "total_cases": 24915,
+      "total_deaths": 343,
+      "new_vaccinations": 446298,
+      "total_vaccinations": 8281172
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 910,
+      "new_deaths": 18,
+      "total_cases": 25825,
+      "total_deaths": 361,
+      "new_vaccinations": 367896,
+      "total_vaccinations": 8649068
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 254,
+      "new_deaths": 20,
+      "total_cases": 26079,
+      "total_deaths": 381,
+      "new_vaccinations": 316722,
+      "total_vaccinations": 8965790
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 973,
+      "new_deaths": 19,
+      "total_cases": 27052,
+      "total_deaths": 400,
+      "new_vaccinations": 313694,
+      "total_vaccinations": 9279484
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 185,
+      "new_deaths": 2,
+      "total_cases": 27237,
+      "total_deaths": 402,
+      "new_vaccinations": 413564,
+      "total_vaccinations": 9693048
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 750,
+      "new_deaths": 1,
+      "total_cases": 27987,
+      "total_deaths": 403,
+      "new_vaccinations": 386622,
+      "total_vaccinations": 10079670
+    }
+  ],
+  "FRA": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 258,
+      "new_deaths": 15,
+      "total_cases": 10258,
+      "total_deaths": 115,
+      "new_vaccinations": 285904,
+      "total_vaccinations": 285904
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 223,
+      "new_deaths": 10,
+      "total_cases": 10481,
+      "total_deaths": 125,
+      "new_vaccinations": 105786,
+      "total_vaccinations": 391690
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 536,
+      "new_deaths": 10,
+      "total_cases": 11017,
+      "total_deaths": 135,
+      "new_vaccinations": 452415,
+      "total_vaccinations": 844105
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 326,
+      "new_deaths": 6,
+      "total_cases": 11343,
+      "total_deaths": 141,
+      "new_vaccinations": 375370,
+      "total_vaccinations": 1219475
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 807,
+      "new_deaths": 9,
+      "total_cases": 12150,
+      "total_deaths": 150,
+      "new_vaccinations": 280052,
+      "total_vaccinations": 1499527
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 393,
+      "new_deaths": 6,
+      "total_cases": 12543,
+      "total_deaths": 156,
+      "new_vaccinations": 392373,
+      "total_vaccinations": 1891900
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 799,
+      "new_deaths": 12,
+      "total_cases": 13342,
+      "total_deaths": 168,
+      "new_vaccinations": 460239,
+      "total_vaccinations": 2352139
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 451,
+      "new_deaths": 14,
+      "total_cases": 13793,
+      "total_deaths": 182,
+      "new_vaccinations": 229604,
+      "total_vaccinations": 2581743
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 838,
+      "new_deaths": 19,
+      "total_cases": 14631,
+      "total_deaths": 201,
+      "new_vaccinations": 494024,
+      "total_vaccinations": 3075767
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 799,
+      "new_deaths": 19,
+      "total_cases": 15430,
+      "total_deaths": 220,
+      "new_vaccinations": 239436,
+      "total_vaccinations": 3315203
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 462,
+      "new_deaths": 5,
+      "total_cases": 15892,
+      "total_deaths": 225,
+      "new_vaccinations": 272380,
+      "total_vaccinations": 3587583
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 440,
+      "new_deaths": 17,
+      "total_cases": 16332,
+      "total_deaths": 242,
+      "new_vaccinations": 145092,
+      "total_vaccinations": 3732675
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 224,
+      "new_deaths": 8,
+      "total_cases": 16556,
+      "total_deaths": 250,
+      "new_vaccinations": 104981,
+      "total_vaccinations": 3837656
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 330,
+      "new_deaths": 5,
+      "total_cases": 16886,
+      "total_deaths": 255,
+      "new_vaccinations": 443873,
+      "total_vaccinations": 4281529
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 506,
+      "new_deaths": 17,
+      "total_cases": 17392,
+      "total_deaths": 272,
+      "new_vaccinations": 305916,
+      "total_vaccinations": 4587445
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 867,
+      "new_deaths": 17,
+      "total_cases": 18259,
+      "total_deaths": 289,
+      "new_vaccinations": 100120,
+      "total_vaccinations": 4687565
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 345,
+      "new_deaths": 11,
+      "total_cases": 18604,
+      "total_deaths": 300,
+      "new_vaccinations": 159717,
+      "total_vaccinations": 4847282
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 204,
+      "new_deaths": 3,
+      "total_cases": 18808,
+      "total_deaths": 303,
+      "new_vaccinations": 280314,
+      "total_vaccinations": 5127596
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 745,
+      "new_deaths": 0,
+      "total_cases": 19553,
+      "total_deaths": 303,
+      "new_vaccinations": 230120,
+      "total_vaccinations": 5357716
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 663,
+      "new_deaths": 4,
+      "total_cases": 20216,
+      "total_deaths": 307,
+      "new_vaccinations": 193886,
+      "total_vaccinations": 5551602
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 643,
+      "new_deaths": 3,
+      "total_cases": 20859,
+      "total_deaths": 310,
+      "new_vaccinations": 260222,
+      "total_vaccinations": 5811824
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 778,
+      "new_deaths": 17,
+      "total_cases": 21637,
+      "total_deaths": 327,
+      "new_vaccinations": 124587,
+      "total_vaccinations": 5936411
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 250,
+      "new_deaths": 0,
+      "total_cases": 21887,
+      "total_deaths": 327,
+      "new_vaccinations": 204181,
+      "total_vaccinations": 6140592
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 747,
+      "new_deaths": 16,
+      "total_cases": 22634,
+      "total_deaths": 343,
+      "new_vaccinations": 470151,
+      "total_vaccinations": 6610743
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 348,
+      "new_deaths": 19,
+      "total_cases": 22982,
+      "total_deaths": 362,
+      "new_vaccinations": 439507,
+      "total_vaccinations": 7050250
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 136,
+      "new_deaths": 11,
+      "total_cases": 23118,
+      "total_deaths": 373,
+      "new_vaccinations": 303799,
+      "total_vaccinations": 7354049
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 559,
+      "new_deaths": 16,
+      "total_cases": 23677,
+      "total_deaths": 389,
+      "new_vaccinations": 177364,
+      "total_vaccinations": 7531413
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 150,
+      "new_deaths": 8,
+      "total_cases": 23827,
+      "total_deaths": 397,
+      "new_vaccinations": 342808,
+      "total_vaccinations": 7874221
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 644,
+      "new_deaths": 20,
+      "total_cases": 24471,
+      "total_deaths": 417,
+      "new_vaccinations": 187229,
+      "total_vaccinations": 8061450
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 228,
+      "new_deaths": 9,
+      "total_cases": 24699,
+      "total_deaths": 426,
+      "new_vaccinations": 179761,
+      "total_vaccinations": 8241211
+    }
+  ],
+  "DEU": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 334,
+      "new_deaths": 14,
+      "total_cases": 10334,
+      "total_deaths": 114,
+      "new_vaccinations": 385025,
+      "total_vaccinations": 385025
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 422,
+      "new_deaths": 3,
+      "total_cases": 10756,
+      "total_deaths": 117,
+      "new_vaccinations": 290534,
+      "total_vaccinations": 675559
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 686,
+      "new_deaths": 7,
+      "total_cases": 11442,
+      "total_deaths": 124,
+      "new_vaccinations": 474816,
+      "total_vaccinations": 1150375
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 408,
+      "new_deaths": 5,
+      "total_cases": 11850,
+      "total_deaths": 129,
+      "new_vaccinations": 108804,
+      "total_vaccinations": 1259179
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 560,
+      "new_deaths": 2,
+      "total_cases": 12410,
+      "total_deaths": 131,
+      "new_vaccinations": 349489,
+      "total_vaccinations": 1608668
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 942,
+      "new_deaths": 0,
+      "total_cases": 13352,
+      "total_deaths": 131,
+      "new_vaccinations": 301584,
+      "total_vaccinations": 1910252
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 532,
+      "new_deaths": 12,
+      "total_cases": 13884,
+      "total_deaths": 143,
+      "new_vaccinations": 446059,
+      "total_vaccinations": 2356311
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 958,
+      "new_deaths": 12,
+      "total_cases": 14842,
+      "total_deaths": 155,
+      "new_vaccinations": 253480,
+      "total_vaccinations": 2609791
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 918,
+      "new_deaths": 7,
+      "total_cases": 15760,
+      "total_deaths": 162,
+      "new_vaccinations": 332749,
+      "total_vaccinations": 2942540
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 191,
+      "new_deaths": 12,
+      "total_cases": 15951,
+      "total_deaths": 174,
+      "new_vaccinations": 256478,
+      "total_vaccinations": 3199018
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 948,
+      "new_deaths": 1,
+      "total_cases": 16899,
+      "total_deaths": 175,
+      "new_vaccinations": 185097,
+      "total_vaccinations": 3384115
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 931,
+      "new_deaths": 17,
+      "total_cases": 17830,
+      "total_deaths": 192,
+      "new_vaccinations": 392785,
+      "total_vaccinations": 3776900
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 689,
+      "new_deaths": 17,
+      "total_cases": 18519,
+      "total_deaths": 209,
+      "new_vaccinations": 382247,
+      "total_vaccinations": 4159147
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 989,
+      "new_deaths": 14,
+      "total_cases": 19508,
+      "total_deaths": 223,
+      "new_vaccinations": 211692,
+      "total_vaccinations": 4370839
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 682,
+      "new_deaths": 20,
+      "total_cases": 20190,
+      "total_deaths": 243,
+      "new_vaccinations": 106701,
+      "total_vaccinations": 4477540
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 710,
+      "new_deaths": 1,
+      "total_cases": 20900,
+      "total_deaths": 244,
+      "new_vaccinations": 234094,
+      "total_vaccinations": 4711634
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 142,
+      "new_deaths": 4,
+      "total_cases": 21042,
+      "total_deaths": 248,
+      "new_vaccinations": 492007,
+      "total_vaccinations": 5203641
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 481,
+      "new_deaths": 5,
+      "total_cases": 21523,
+      "total_deaths": 253,
+      "new_vaccinations": 435505,
+      "total_vaccinations": 5639146
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 308,
+      "new_deaths": 16,
+      "total_cases": 21831,
+      "total_deaths": 269,
+      "new_vaccinations": 220437,
+      "total_vaccinations": 5859583
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 841,
+      "new_deaths": 9,
+      "total_cases": 22672,
+      "total_deaths": 278,
+      "new_vaccinations": 156139,
+      "total_vaccinations": 6015722
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 973,
+      "new_deaths": 4,
+      "total_cases": 23645,
+      "total_deaths": 282,
+      "new_vaccinations": 197677,
+      "total_vaccinations": 6213399
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 979,
+      "new_deaths": 10,
+      "total_cases": 24624,
+      "total_deaths": 292,
+      "new_vaccinations": 209311,
+      "total_vaccinations": 6422710
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 645,
+      "new_deaths": 9,
+      "total_cases": 25269,
+      "total_deaths": 301,
+      "new_vaccinations": 464746,
+      "total_vaccinations": 6887456
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 496,
+      "new_deaths": 16,
+      "total_cases": 25765,
+      "total_deaths": 317,
+      "new_vaccinations": 407915,
+      "total_vaccinations": 7295371
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 215,
+      "new_deaths": 15,
+      "total_cases": 25980,
+      "total_deaths": 332,
+      "new_vaccinations": 113188,
+      "total_vaccinations": 7408559
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 396,
+      "new_deaths": 5,
+      "total_cases": 26376,
+      "total_deaths": 337,
+      "new_vaccinations": 196166,
+      "total_vaccinations": 7604725
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 135,
+      "new_deaths": 10,
+      "total_cases": 26511,
+      "total_deaths": 347,
+      "new_vaccinations": 460358,
+      "total_vaccinations": 8065083
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 715,
+      "new_deaths": 2,
+      "total_cases": 27226,
+      "total_deaths": 349,
+      "new_vaccinations": 475091,
+      "total_vaccinations": 8540174
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 542,
+      "new_deaths": 16,
+      "total_cases": 27768,
+      "total_deaths": 365,
+      "new_vaccinations": 251889,
+      "total_vaccinations": 8792063
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 395,
+      "new_deaths": 10,
+      "total_cases": 28163,
+      "total_deaths": 375,
+      "new_vaccinations": 498615,
+      "total_vaccinations": 9290678
+    }
+  ],
+  "JPN": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 548,
+      "new_deaths": 10,
+      "total_cases": 10548,
+      "total_deaths": 110,
+      "new_vaccinations": 294865,
+      "total_vaccinations": 294865
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 555,
+      "new_deaths": 0,
+      "total_cases": 11103,
+      "total_deaths": 110,
+      "new_vaccinations": 297439,
+      "total_vaccinations": 592304
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 577,
+      "new_deaths": 19,
+      "total_cases": 11680,
+      "total_deaths": 129,
+      "new_vaccinations": 230727,
+      "total_vaccinations": 823031
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 810,
+      "new_deaths": 12,
+      "total_cases": 12490,
+      "total_deaths": 141,
+      "new_vaccinations": 113869,
+      "total_vaccinations": 936900
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 106,
+      "new_deaths": 8,
+      "total_cases": 12596,
+      "total_deaths": 149,
+      "new_vaccinations": 304327,
+      "total_vaccinations": 1241227
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 634,
+      "new_deaths": 4,
+      "total_cases": 13230,
+      "total_deaths": 153,
+      "new_vaccinations": 229647,
+      "total_vaccinations": 1470874
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 543,
+      "new_deaths": 18,
+      "total_cases": 13773,
+      "total_deaths": 171,
+      "new_vaccinations": 359009,
+      "total_vaccinations": 1829883
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 338,
+      "new_deaths": 17,
+      "total_cases": 14111,
+      "total_deaths": 188,
+      "new_vaccinations": 319466,
+      "total_vaccinations": 2149349
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 696,
+      "new_deaths": 17,
+      "total_cases": 14807,
+      "total_deaths": 205,
+      "new_vaccinations": 404736,
+      "total_vaccinations": 2554085
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 256,
+      "new_deaths": 4,
+      "total_cases": 15063,
+      "total_deaths": 209,
+      "new_vaccinations": 375215,
+      "total_vaccinations": 2929300
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 236,
+      "new_deaths": 0,
+      "total_cases": 15299,
+      "total_deaths": 209,
+      "new_vaccinations": 130458,
+      "total_vaccinations": 3059758
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 887,
+      "new_deaths": 8,
+      "total_cases": 16186,
+      "total_deaths": 217,
+      "new_vaccinations": 116844,
+      "total_vaccinations": 3176602
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 740,
+      "new_deaths": 5,
+      "total_cases": 16926,
+      "total_deaths": 222,
+      "new_vaccinations": 417849,
+      "total_vaccinations": 3594451
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 955,
+      "new_deaths": 20,
+      "total_cases": 17881,
+      "total_deaths": 242,
+      "new_vaccinations": 139542,
+      "total_vaccinations": 3733993
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 814,
+      "new_deaths": 9,
+      "total_cases": 18695,
+      "total_deaths": 251,
+      "new_vaccinations": 143273,
+      "total_vaccinations": 3877266
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 174,
+      "new_deaths": 12,
+      "total_cases": 18869,
+      "total_deaths": 263,
+      "new_vaccinations": 108428,
+      "total_vaccinations": 3985694
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 895,
+      "new_deaths": 11,
+      "total_cases": 19764,
+      "total_deaths": 274,
+      "new_vaccinations": 182480,
+      "total_vaccinations": 4168174
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 458,
+      "new_deaths": 13,
+      "total_cases": 20222,
+      "total_deaths": 287,
+      "new_vaccinations": 467503,
+      "total_vaccinations": 4635677
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 405,
+      "new_deaths": 17,
+      "total_cases": 20627,
+      "total_deaths": 304,
+      "new_vaccinations": 436883,
+      "total_vaccinations": 5072560
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 182,
+      "new_deaths": 16,
+      "total_cases": 20809,
+      "total_deaths": 320,
+      "new_vaccinations": 399308,
+      "total_vaccinations": 5471868
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 107,
+      "new_deaths": 10,
+      "total_cases": 20916,
+      "total_deaths": 330,
+      "new_vaccinations": 156737,
+      "total_vaccinations": 5628605
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 681,
+      "new_deaths": 0,
+      "total_cases": 21597,
+      "total_deaths": 330,
+      "new_vaccinations": 148820,
+      "total_vaccinations": 5777425
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 694,
+      "new_deaths": 2,
+      "total_cases": 22291,
+      "total_deaths": 332,
+      "new_vaccinations": 392774,
+      "total_vaccinations": 6170199
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 287,
+      "new_deaths": 3,
+      "total_cases": 22578,
+      "total_deaths": 335,
+      "new_vaccinations": 179657,
+      "total_vaccinations": 6349856
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 840,
+      "new_deaths": 17,
+      "total_cases": 23418,
+      "total_deaths": 352,
+      "new_vaccinations": 315300,
+      "total_vaccinations": 6665156
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 435,
+      "new_deaths": 18,
+      "total_cases": 23853,
+      "total_deaths": 370,
+      "new_vaccinations": 423484,
+      "total_vaccinations": 7088640
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 319,
+      "new_deaths": 20,
+      "total_cases": 24172,
+      "total_deaths": 390,
+      "new_vaccinations": 359033,
+      "total_vaccinations": 7447673
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 527,
+      "new_deaths": 13,
+      "total_cases": 24699,
+      "total_deaths": 403,
+      "new_vaccinations": 491462,
+      "total_vaccinations": 7939135
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 595,
+      "new_deaths": 6,
+      "total_cases": 25294,
+      "total_deaths": 409,
+      "new_vaccinations": 105007,
+      "total_vaccinations": 8044142
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 402,
+      "new_deaths": 10,
+      "total_cases": 25696,
+      "total_deaths": 419,
+      "new_vaccinations": 347381,
+      "total_vaccinations": 8391523
+    }
+  ],
+  "AUS": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 772,
+      "new_deaths": 5,
+      "total_cases": 10772,
+      "total_deaths": 105,
+      "new_vaccinations": 319044,
+      "total_vaccinations": 319044
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 264,
+      "new_deaths": 19,
+      "total_cases": 11036,
+      "total_deaths": 124,
+      "new_vaccinations": 397524,
+      "total_vaccinations": 716568
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 986,
+      "new_deaths": 14,
+      "total_cases": 12022,
+      "total_deaths": 138,
+      "new_vaccinations": 111214,
+      "total_vaccinations": 827782
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 870,
+      "new_deaths": 10,
+      "total_cases": 12892,
+      "total_deaths": 148,
+      "new_vaccinations": 216941,
+      "total_vaccinations": 1044723
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 674,
+      "new_deaths": 15,
+      "total_cases": 13566,
+      "total_deaths": 163,
+      "new_vaccinations": 481356,
+      "total_vaccinations": 1526079
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 646,
+      "new_deaths": 12,
+      "total_cases": 14212,
+      "total_deaths": 175,
+      "new_vaccinations": 172414,
+      "total_vaccinations": 1698493
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 277,
+      "new_deaths": 3,
+      "total_cases": 14489,
+      "total_deaths": 178,
+      "new_vaccinations": 222709,
+      "total_vaccinations": 1921202
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 852,
+      "new_deaths": 12,
+      "total_cases": 15341,
+      "total_deaths": 190,
+      "new_vaccinations": 325653,
+      "total_vaccinations": 2246855
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 987,
+      "new_deaths": 13,
+      "total_cases": 16328,
+      "total_deaths": 203,
+      "new_vaccinations": 386984,
+      "total_vaccinations": 2633839
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 395,
+      "new_deaths": 10,
+      "total_cases": 16723,
+      "total_deaths": 213,
+      "new_vaccinations": 211380,
+      "total_vaccinations": 2845219
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 252,
+      "new_deaths": 10,
+      "total_cases": 16975,
+      "total_deaths": 223,
+      "new_vaccinations": 283663,
+      "total_vaccinations": 3128882
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 866,
+      "new_deaths": 0,
+      "total_cases": 17841,
+      "total_deaths": 223,
+      "new_vaccinations": 367378,
+      "total_vaccinations": 3496260
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 985,
+      "new_deaths": 10,
+      "total_cases": 18826,
+      "total_deaths": 233,
+      "new_vaccinations": 115946,
+      "total_vaccinations": 3612206
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 738,
+      "new_deaths": 16,
+      "total_cases": 19564,
+      "total_deaths": 249,
+      "new_vaccinations": 245255,
+      "total_vaccinations": 3857461
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 897,
+      "new_deaths": 9,
+      "total_cases": 20461,
+      "total_deaths": 258,
+      "new_vaccinations": 155395,
+      "total_vaccinations": 4012856
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 319,
+      "new_deaths": 5,
+      "total_cases": 20780,
+      "total_deaths": 263,
+      "new_vaccinations": 229621,
+      "total_vaccinations": 4242477
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 498,
+      "new_deaths": 20,
+      "total_cases": 21278,
+      "total_deaths": 283,
+      "new_vaccinations": 250493,
+      "total_vaccinations": 4492970
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 799,
+      "new_deaths": 4,
+      "total_cases": 22077,
+      "total_deaths": 287,
+      "new_vaccinations": 283224,
+      "total_vaccinations": 4776194
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 251,
+      "new_deaths": 16,
+      "total_cases": 22328,
+      "total_deaths": 303,
+      "new_vaccinations": 278257,
+      "total_vaccinations": 5054451
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 329,
+      "new_deaths": 12,
+      "total_cases": 22657,
+      "total_deaths": 315,
+      "new_vaccinations": 232461,
+      "total_vaccinations": 5286912
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 120,
+      "new_deaths": 16,
+      "total_cases": 22777,
+      "total_deaths": 331,
+      "new_vaccinations": 139802,
+      "total_vaccinations": 5426714
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 690,
+      "new_deaths": 16,
+      "total_cases": 23467,
+      "total_deaths": 347,
+      "new_vaccinations": 269231,
+      "total_vaccinations": 5695945
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 863,
+      "new_deaths": 6,
+      "total_cases": 24330,
+      "total_deaths": 353,
+      "new_vaccinations": 406127,
+      "total_vaccinations": 6102072
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 979,
+      "new_deaths": 4,
+      "total_cases": 25309,
+      "total_deaths": 357,
+      "new_vaccinations": 132986,
+      "total_vaccinations": 6235058
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 439,
+      "new_deaths": 16,
+      "total_cases": 25748,
+      "total_deaths": 373,
+      "new_vaccinations": 401422,
+      "total_vaccinations": 6636480
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 259,
+      "new_deaths": 18,
+      "total_cases": 26007,
+      "total_deaths": 391,
+      "new_vaccinations": 347140,
+      "total_vaccinations": 6983620
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 157,
+      "new_deaths": 20,
+      "total_cases": 26164,
+      "total_deaths": 411,
+      "new_vaccinations": 199732,
+      "total_vaccinations": 7183352
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 352,
+      "new_deaths": 20,
+      "total_cases": 26516,
+      "total_deaths": 431,
+      "new_vaccinations": 313821,
+      "total_vaccinations": 7497173
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 493,
+      "new_deaths": 15,
+      "total_cases": 27009,
+      "total_deaths": 446,
+      "new_vaccinations": 208763,
+      "total_vaccinations": 7705936
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 959,
+      "new_deaths": 18,
+      "total_cases": 27968,
+      "total_deaths": 464,
+      "new_vaccinations": 314568,
+      "total_vaccinations": 8020504
+    }
+  ],
+  "ZAF": [
+    {
+      "date": "2023-01-01",
+      "new_cases": 893,
+      "new_deaths": 18,
+      "total_cases": 10893,
+      "total_deaths": 118,
+      "new_vaccinations": 329311,
+      "total_vaccinations": 329311
+    },
+    {
+      "date": "2023-01-02",
+      "new_cases": 739,
+      "new_deaths": 20,
+      "total_cases": 11632,
+      "total_deaths": 138,
+      "new_vaccinations": 440886,
+      "total_vaccinations": 770197
+    },
+    {
+      "date": "2023-01-03",
+      "new_cases": 850,
+      "new_deaths": 9,
+      "total_cases": 12482,
+      "total_deaths": 147,
+      "new_vaccinations": 390291,
+      "total_vaccinations": 1160488
+    },
+    {
+      "date": "2023-01-04",
+      "new_cases": 891,
+      "new_deaths": 16,
+      "total_cases": 13373,
+      "total_deaths": 163,
+      "new_vaccinations": 378539,
+      "total_vaccinations": 1539027
+    },
+    {
+      "date": "2023-01-05",
+      "new_cases": 476,
+      "new_deaths": 19,
+      "total_cases": 13849,
+      "total_deaths": 182,
+      "new_vaccinations": 372811,
+      "total_vaccinations": 1911838
+    },
+    {
+      "date": "2023-01-06",
+      "new_cases": 885,
+      "new_deaths": 14,
+      "total_cases": 14734,
+      "total_deaths": 196,
+      "new_vaccinations": 475893,
+      "total_vaccinations": 2387731
+    },
+    {
+      "date": "2023-01-07",
+      "new_cases": 377,
+      "new_deaths": 13,
+      "total_cases": 15111,
+      "total_deaths": 209,
+      "new_vaccinations": 133861,
+      "total_vaccinations": 2521592
+    },
+    {
+      "date": "2023-01-08",
+      "new_cases": 476,
+      "new_deaths": 1,
+      "total_cases": 15587,
+      "total_deaths": 210,
+      "new_vaccinations": 358958,
+      "total_vaccinations": 2880550
+    },
+    {
+      "date": "2023-01-09",
+      "new_cases": 362,
+      "new_deaths": 8,
+      "total_cases": 15949,
+      "total_deaths": 218,
+      "new_vaccinations": 285442,
+      "total_vaccinations": 3165992
+    },
+    {
+      "date": "2023-01-10",
+      "new_cases": 557,
+      "new_deaths": 16,
+      "total_cases": 16506,
+      "total_deaths": 234,
+      "new_vaccinations": 480189,
+      "total_vaccinations": 3646181
+    },
+    {
+      "date": "2023-01-11",
+      "new_cases": 464,
+      "new_deaths": 18,
+      "total_cases": 16970,
+      "total_deaths": 252,
+      "new_vaccinations": 379043,
+      "total_vaccinations": 4025224
+    },
+    {
+      "date": "2023-01-12",
+      "new_cases": 818,
+      "new_deaths": 15,
+      "total_cases": 17788,
+      "total_deaths": 267,
+      "new_vaccinations": 136740,
+      "total_vaccinations": 4161964
+    },
+    {
+      "date": "2023-01-13",
+      "new_cases": 693,
+      "new_deaths": 2,
+      "total_cases": 18481,
+      "total_deaths": 269,
+      "new_vaccinations": 103424,
+      "total_vaccinations": 4265388
+    },
+    {
+      "date": "2023-01-14",
+      "new_cases": 886,
+      "new_deaths": 3,
+      "total_cases": 19367,
+      "total_deaths": 272,
+      "new_vaccinations": 217192,
+      "total_vaccinations": 4482580
+    },
+    {
+      "date": "2023-01-15",
+      "new_cases": 103,
+      "new_deaths": 5,
+      "total_cases": 19470,
+      "total_deaths": 277,
+      "new_vaccinations": 155306,
+      "total_vaccinations": 4637886
+    },
+    {
+      "date": "2023-01-16",
+      "new_cases": 985,
+      "new_deaths": 1,
+      "total_cases": 20455,
+      "total_deaths": 278,
+      "new_vaccinations": 388964,
+      "total_vaccinations": 5026850
+    },
+    {
+      "date": "2023-01-17",
+      "new_cases": 836,
+      "new_deaths": 15,
+      "total_cases": 21291,
+      "total_deaths": 293,
+      "new_vaccinations": 247486,
+      "total_vaccinations": 5274336
+    },
+    {
+      "date": "2023-01-18",
+      "new_cases": 876,
+      "new_deaths": 7,
+      "total_cases": 22167,
+      "total_deaths": 300,
+      "new_vaccinations": 325377,
+      "total_vaccinations": 5599713
+    },
+    {
+      "date": "2023-01-19",
+      "new_cases": 344,
+      "new_deaths": 8,
+      "total_cases": 22511,
+      "total_deaths": 308,
+      "new_vaccinations": 213714,
+      "total_vaccinations": 5813427
+    },
+    {
+      "date": "2023-01-20",
+      "new_cases": 355,
+      "new_deaths": 13,
+      "total_cases": 22866,
+      "total_deaths": 321,
+      "new_vaccinations": 374603,
+      "total_vaccinations": 6188030
+    },
+    {
+      "date": "2023-01-21",
+      "new_cases": 845,
+      "new_deaths": 18,
+      "total_cases": 23711,
+      "total_deaths": 339,
+      "new_vaccinations": 379559,
+      "total_vaccinations": 6567589
+    },
+    {
+      "date": "2023-01-22",
+      "new_cases": 827,
+      "new_deaths": 10,
+      "total_cases": 24538,
+      "total_deaths": 349,
+      "new_vaccinations": 156551,
+      "total_vaccinations": 6724140
+    },
+    {
+      "date": "2023-01-23",
+      "new_cases": 610,
+      "new_deaths": 10,
+      "total_cases": 25148,
+      "total_deaths": 359,
+      "new_vaccinations": 384662,
+      "total_vaccinations": 7108802
+    },
+    {
+      "date": "2023-01-24",
+      "new_cases": 888,
+      "new_deaths": 10,
+      "total_cases": 26036,
+      "total_deaths": 369,
+      "new_vaccinations": 342407,
+      "total_vaccinations": 7451209
+    },
+    {
+      "date": "2023-01-25",
+      "new_cases": 642,
+      "new_deaths": 14,
+      "total_cases": 26678,
+      "total_deaths": 383,
+      "new_vaccinations": 207416,
+      "total_vaccinations": 7658625
+    },
+    {
+      "date": "2023-01-26",
+      "new_cases": 883,
+      "new_deaths": 19,
+      "total_cases": 27561,
+      "total_deaths": 402,
+      "new_vaccinations": 184203,
+      "total_vaccinations": 7842828
+    },
+    {
+      "date": "2023-01-27",
+      "new_cases": 604,
+      "new_deaths": 13,
+      "total_cases": 28165,
+      "total_deaths": 415,
+      "new_vaccinations": 157330,
+      "total_vaccinations": 8000158
+    },
+    {
+      "date": "2023-01-28",
+      "new_cases": 514,
+      "new_deaths": 3,
+      "total_cases": 28679,
+      "total_deaths": 418,
+      "new_vaccinations": 306384,
+      "total_vaccinations": 8306542
+    },
+    {
+      "date": "2023-01-29",
+      "new_cases": 389,
+      "new_deaths": 9,
+      "total_cases": 29068,
+      "total_deaths": 427,
+      "new_vaccinations": 143896,
+      "total_vaccinations": 8450438
+    },
+    {
+      "date": "2023-01-30",
+      "new_cases": 333,
+      "new_deaths": 3,
+      "total_cases": 29401,
+      "total_deaths": 430,
+      "new_vaccinations": 192489,
+      "total_vaccinations": 8642927
+    }
+  ]
+}
